@@ -2,7 +2,7 @@
 return [
 'cnf_appname' 			=> 'Abusaid Sheikh',
 'cnf_appdesc' 			=> 'Abusaid Sheikh',
-'cnf_comname' 			=> 'VMSL',
+'cnf_comname' 			=> 'Nexkraft Limited',
 'cnf_email' 			=> 'abusaidskbabu@gmail.com',
 'cnf_metakey' 			=> 'Abusaid Sheikh',
 'cnf_metadesc' 		=> 'Abusaid Sheikh',
